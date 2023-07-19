@@ -18,6 +18,8 @@ Here are some important fields (with the respective **component key**) you will 
 - **Bonus IP** - _bonus_ip_
 - **Initiative Bonus** - _initiative_bonus_
 
+Other effects, attributes and modifiers are not tracked and will have be noted separately in your game.
+
 When you equip an armor or accessory, these are the main attributes CSB will check and modify. Do note that you can also find the component key by clicking on the respective fields in "__Armor_" and "__Accessory_" template
 
 **Note:** "Make item unique ensures" checkbox that your user does not accidentally add more than 1 instance of the gear into their character sheet.
