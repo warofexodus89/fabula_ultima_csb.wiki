@@ -41,7 +41,7 @@ It is an array of elements with each element containing four properties.
 
 By default these are the keys for the respective character sheet attributes.
 
-![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/31c94216-2de8-43d8-aeae-ac50e8d9e8a8)
+![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/3600cc2a-659b-4c62-80e7-05365b527638)
 
 You can once again find the component keys by clicking on the respective fields at "__Fabula Ultima PC template_" .
 
@@ -63,6 +63,8 @@ To make this item work you will add the following item attribute to the item she
 
 Once you have created your gear and added the item attributes, you can test it out by dragging it to a character sheet and equipping it!
 
-
+https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/326eeac6-eb59-4ee0-9cbc-48a8d721a719
 
 **Note:** It's good to note that gears dragged to the character sheet are personal (changes to the gear are not shared by other players wearing the same gear).
+
+...And that's it! Just be careful with negative values as it might become an addition if you use a subtract operator with negative values.
