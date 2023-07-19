@@ -4,19 +4,65 @@ This part of the tutorial assumes you've already imported the templates. If you 
 
 ## 1. Creating an armor
 
-To get things started, you will want to create an armor first in Foundry. 
+To get things started, you will want to create an armor with actual attributes in Foundry. 
 
 ![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/b62b4354-a274-43d5-802d-918794bb5020)
 
-Here are some important fields you will want to note off:
+Here are some important fields (with the respective **component key**) you will want to take note off:
 
-- **Equipped?** 
-- **Base def**(if martial)/**Bonus def**
-- **Mdef**
-- **Bonus HP**
-- **Bonus MP**
-- **Bonus IP**
-- **Initiative Bonus**
+- **Equipped?** - _is_equipped_
+- **Base def**(if martial)/**Bonus def** - _armor_mod_
+- **Mdef** - _magic_defense_mod_
+- **Bonus HP** - _bonus_hp_
+- **Bonus MP** - _bonus_mp_
+- **Bonus IP** - _bonus_ip_
+- **Initiative Bonus** - _initiative_bonus_
+
+When you equip an armor or accessory, these are the main attributes CSB will check and modify. Do note that you can also find the component key by clicking on the respective fields in "__Armor_" and "__Accessory_" template
+
+**Note:** "Make item unique ensures" checkbox that your user does not accidentally add more than 1 instance of the gear into their character sheet.
+
+## 2. Adding item attributes
+
+Once you have created your gear, it's time to add item attributes so that CSB can read it and apply changes to the character sheet.
+
+![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/eb27a2b8-48d1-4e88-8976-af1d61146463)
+
+## 3. The 'Configure modifiers' window
+
+![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/7e6d7d46-b8cd-4cf0-abfd-c820ee98cb9f)
+
+It is an array of elements with each element containing four properties.
+
+* **Prior.:** Corresponds to the loading priority order
+* **Key:** Refers to the key of the element to modify on the **character sheet**
+* **Op.:** Indicates which operator to use
+* **Value formula:** Represents the formula that will be evaluated
+
+By default these are the keys for the respective character sheet attributes.
+
+![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/31c94216-2de8-43d8-aeae-ac50e8d9e8a8)
+
+You can once again find the component keys by clicking on the respective fields at "__Fabula Ultima PC template_" .
+
+'_is_equipped_' is set as a condition so that the attribute bonuses only apply if the **Equipped** checkbox is ticked on the item sheet. 
+
+### 3.1. Example
+
+The Bone Armor is a martial armor that has base defense of 12 (martial armors has no bonus defense). Since it is heavy, it also gives a -3 penalty to initiative.
+
+To make this item work you will add the following item attribute to the item sheet.
+
+`total_mdef + ${is_equipped ? 12 : 0}$`
+
+`total_init + ${is_equipped ? -3 : 0}$`
+
+![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/ad3d06f9-1057-461a-91df-f7fcde2ebcd7)
+
+## 4. Equipping gear
+
+Once you have created your gear and added the item attributes, you can test it out by dragging it to a character sheet and equipping it!
 
 
 
+**Note:** It's good to note that gears dragged to the character sheet are personal (changes to the gear are not shared by other players wearing the same gear).
