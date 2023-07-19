@@ -3,3 +3,5 @@
 <p align="center"><img src="https://static.wikia.nocookie.net/makerpedia/images/6/6d/RPGXPEquipe.gif/revision/latest/scale-to-width-down/415?cb=20101110194956&path-prefix=pt-br"></p>
 
 ## Table of Contents
+
+- [Equipping armors and accessories](https://github.com/warofexodus89/fabula_ultima_csb/wiki/Equipping-armors-and-accessories)
