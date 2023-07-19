@@ -1,7 +1,5 @@
 # Template usage and customization
 
-
-![RPGXPEquipe](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/71063463-62b2-4603-9336-755659d608a8)!
-
+<p align="center"><img src="https://static.wikia.nocookie.net/makerpedia/images/6/6d/RPGXPEquipe.gif/revision/latest/scale-to-width-down/415?cb=20101110194956&path-prefix=pt-br"></p>
 
 ## Table of Contents
