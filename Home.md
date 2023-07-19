@@ -1,5 +1,6 @@
 # Template usage and customization
 
-<p align="center"><img src="../media/Fabula-Ultima-Kit-del-Game-Master-Copertina.jpg"></p>
+<p align="center"><img src="../media/game-master.jpg"></p>
+
 
 ## Table of Contents
