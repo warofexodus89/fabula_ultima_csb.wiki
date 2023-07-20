@@ -4,4 +4,4 @@
 
 ## Table of Contents
 
-- [Equipping armors and accessories](https://github.com/warofexodus89/fabula_ultima_csb/wiki/Equipping-armors-and-accessories)
+- [1. Equipping armors and accessories](https://github.com/warofexodus89/fabula_ultima_csb/wiki/Equipping-armors-and-accessories)
