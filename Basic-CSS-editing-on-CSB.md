@@ -19,7 +19,7 @@ Additional references that helps with CSS styling:
 
 ## 1. Figuring out the CSS classes
 
-The styling of the CSB sheet is done by assigning a CSS class (specified in _"fabula-template-sheets.css"_) to a component. You can assign more than one CSS class as long as you separate the classes with a spacing in between. The CSS class field for component is hidden away under "**Advanced configuration**".
+The styling of the CSB sheet is done by assigning a CSS class (specified in **"fabula-template-sheets.css"**) to a component. You can assign more than one CSS class as long as you separate the classes with a spacing in between. The CSS class field for component is hidden away under **"Advanced configuration"**.
 
 ![image](https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/9a5e3ed5-9cbd-4fdc-9a87-1734fa022b55)
 
