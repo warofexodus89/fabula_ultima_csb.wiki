@@ -27,7 +27,7 @@ The styling of the CSB sheet is done by assigning a CSS class (specified in _"fa
 
 You've added a new item container under the **"Notes"** tab but it's looking rather off. You will want to apply a CSS class to it so that it looks like the other item containers in the sheet.
 
-Uploading Applying CSS classes.mp4…
+https://github.com/warofexodus89/fabula_ultima_csb/assets/4443200/8a28a878-0d6d-4b6c-891f-b2497ff5db94
 
 ## 3. Basic CSS reference sheet
 
