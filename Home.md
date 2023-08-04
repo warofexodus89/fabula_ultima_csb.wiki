@@ -6,3 +6,4 @@
 
 - [1. Equipping armors and accessories](https://github.com/warofexodus89/fabula_ultima_csb/wiki/1.-Equipping-armors-and-accessories)
 - [2. Basic CSS editing on CSB](https://github.com/warofexodus89/fabula_ultima_csb/wiki/2.-Basic-CSS-editing-on-CSB)
+- [3. Creating Status Effects](https://github.com/warofexodus89/fabula_ultima_csb/wiki/3.-Creating-Status-Effects)
